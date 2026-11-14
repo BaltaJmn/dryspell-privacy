@@ -1,0 +1,17 @@
+:root { --paper: #f3ecdd; --card: #fbf7ee; --ink: #1b2b2a; --soft: #5f6b66; --rule: #d8cdb6; --orange: #e8601c; --pine: #15302d; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 56px 24px 80px; }
+h1, h2 { font-family: "Iowan Old Style", Palatino, Georgia, serif; line-height: 1.15; }
+h1 { font-size: 44px; margin: 0 0 12px; }
+h2 { font-size: 26px; margin: 44px 0 8px; padding-top: 18px; border-top: 1px solid var(--rule); }
+p, li { color: var(--ink); }
+.lead { font-size: 21px; color: var(--soft); }
+.kicker { font: 700 12px/1 "SF Mono", Menlo, monospace; letter-spacing: .2em; text-transform: uppercase; color: var(--soft); margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
+.kicker img { width: 44px; height: 44px; border-radius: 10px; }
+a { color: var(--orange); }
+.note { background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--orange); padding: 14px 18px; border-radius: 4px; }
+footer { margin-top: 56px; font-size: 14px; color: var(--soft); }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+td, th { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 700 12px/1 "SF Mono", Menlo, monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
