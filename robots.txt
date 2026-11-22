@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://dryspell.baltajmn.dev/sitemap.xml
