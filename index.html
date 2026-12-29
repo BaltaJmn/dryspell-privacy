@@ -3,17 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dryspell: outdoor work weather for iPhone</title>
+<title>Dryspell: dew point calculator and paint weather for iPhone</title>
 <link rel="canonical" href="https://dryspell.baltajmn.dev/">
-<meta name="description" content="Dryspell reads the hourly forecast against the limits of your paint, stain, concrete, roofing or sealer and shows the hours that work, or why a day does not.">
+<meta name="description" content="Dryspell works out the dew point from air temperature and humidity, tells you if a surface is dry enough to paint, and finds the hours your paint, stain, concrete or sealer can use.">
 <link rel="icon" href="assets/icon-180.png">
 <link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Dryspell",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "iOS",
+   "url": "https://dryspell.baltajmn.dev/",
+   "description": "Dryspell works out the dew point and finds dry hours in the forecast for painting, staining and sealing.",
+   "sameAs": "https://apps.apple.com/app/id6832972275"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I check the dew point before painting outside?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Get the air temperature and humidity from your weather app. When humidity is above 50 percent, a quick estimate in Fahrenheit is: subtract the humidity from 100, multiply by 0.36, and take that away from the air temperature. The surface you paint should be at least 5 degrees F (3 degrees C) above the dew point. In Dryspell, type the two numbers or use the weather where you are, add the surface temperature, and it says if it is dry enough."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What app tells me if the weather is good to stain my deck?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dryspell does this on iPhone. Choose deck finish or stain, set the place, and it checks the hourly forecast for temperature, dew point, humidity, wind and rain, including dry time before and after the work. Each day shows which hours work and why others do not. The free version looks three days ahead. Ten days, your own product limits and alerts need Dryspell Pro. The label on your stain still comes first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I painted my fence and morning dew left it streaky. How do I know when it is dry enough to paint?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Wait until the wood looks and feels dry, then compare its temperature with the dew point. An infrared thermometer reads the surface. You want it at least 5 degrees F (3 degrees C) above the dew point, and you want it to stay that way long enough for the paint to dry before evening dew. Dryspell takes your surface temperature and tells you if moisture will settle, then finds the hours in the forecast that leave enough drying time."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <main>
   <div class="kicker"><img src="assets/icon-180.png" alt="Dryspell icon">Dryspell for iPhone</div>
-  <h1>Find the dry hours your job can really use.</h1>
-  <p class="lead">Exterior work fails quietly: paint over dew, a slab dried by wind, sealer rained on at four. Dryspell holds the hourly forecast up against what your product needs.</p>
+  <h1>Is it dry enough to paint?</h1>
+  <p class="lead">Dryspell is an iPhone app that works out the dew point from the air temperature and the humidity, and tells you if the surface is dry enough. Then it reads the hourly forecast and finds the hours your job can really use.</p>
 <p><a href="https://apps.apple.com/app/apple-store/id6832972275?pt=129564006&amp;ct=web-home&amp;mt=8">Get Dryspell on the App Store</a></p>
 
   <h2>What it does</h2>
@@ -26,6 +71,13 @@
   </ul>
 
   <p class="note">Dryspell is guidance, not a guarantee. Forecasts are sometimes wrong and every product has its own label. Follow the label on the can or the bag first.</p>
+
+  <h2>How do I check the dew point before painting outside?</h2>
+  <p>Get the air temperature and humidity from your weather app. When humidity is above 50 percent, a quick estimate in Fahrenheit is: subtract the humidity from 100, multiply by 0.36, and take that away from the air temperature. The surface you paint should be at least 5 degrees F (3 degrees C) above the dew point. In Dryspell, type the two numbers or use the weather where you are, add the surface temperature, and it says if it is dry enough.</p>
+  <h2>What app tells me if the weather is good to stain my deck?</h2>
+  <p>Dryspell does this on iPhone. Choose deck finish or stain, set the place, and it checks the hourly forecast for temperature, dew point, humidity, wind and rain, including dry time before and after the work. Each day shows which hours work and why others do not. The free version looks three days ahead. Ten days, your own product limits and alerts need Dryspell Pro. The label on your stain still comes first.</p>
+  <h2>I painted my fence and morning dew left it streaky. How do I know when it is dry enough to paint?</h2>
+  <p>Wait until the wood looks and feels dry, then compare its temperature with the dew point. An infrared thermometer reads the surface. You want it at least 5 degrees F (3 degrees C) above the dew point, and you want it to stay that way long enough for the paint to dry before evening dew. Dryspell takes your surface temperature and tells you if moisture will settle, then finds the hours in the forecast that leave enough drying time.</p>
 
   <h2>Weather data</h2>
   <p>Forecasts come from Apple Weather. <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather legal attribution</a>.</p>
